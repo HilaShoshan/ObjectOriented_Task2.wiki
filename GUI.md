@@ -4,10 +4,25 @@
 
 # GUI explanation:
 
-You van choose three options:
-1. graph: 
+_You van choose three options:_
+
+**1. graph: **
+
 save - choose a name and save the graph as a file.
+
 load - init a saved graph from a file.
+
+show graph - to draw the graph: the black circles represents the nodes, and the numbers on it: the keys. 
+there is an arrow from source to dest where exists dirrected edge.
+the weights of the edges are represented as a number on the edge, closer to dest node.
+
+**2. algorithms: **
+
+All the optional algorithms to do on the graph.
+
+**3. add / remove: **
+
+Enable add / remove node or edge from the graph.
 
 ***
 * public Graph_GUI() - init a new graph_gui.
