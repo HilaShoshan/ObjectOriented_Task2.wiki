@@ -10,6 +10,8 @@ we have getters and setters of:
 * isVisit (int variable).
 
 
+***
+
 edge class:
 we have getters and setters of:
 * src (the ID of every vartex),
