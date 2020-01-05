@@ -1,4 +1,13 @@
-This class contains methods that can paint a graph to the screen, using StdDraw class and JFrame.
+**This class contains methods that can paint a graph to the screen, using StdDraw class and JFrame.**
+
+![OUR GUI](http://www.up2me.co.il/imgs/96903375.png)
+
+# GUI explanation:
+
+You van choose three options:
+1. graph: 
+save - choose a name and save the graph as a file.
+load - init a saved graph from a file.
 
 ***
 * public Graph_GUI() - init a new graph_gui.
